@@ -7,6 +7,6 @@ langchain_openai==0.1.1
 langchain_text_splitters==0.0.1
 sentence_transformers==2.6.1
 streamlit==1.33.0
-transformers==4.39.1
+transformers==5.5.0
 uvicorn==0.29.0
 faiss-cpu==1.8.0
